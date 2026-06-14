@@ -1,0 +1,420 @@
+{
+  "export_info": {
+    "export_date": "2024-03-15",
+    "version": "1.0",
+    "description": "Database exports for Intelligent Database Query Agent PoC"
+  },
+  "databases": {
+    "db2": {
+      "database_name": "db2_production",
+      "database_type": "DB2",
+      "export_location": "database_exports/db2_exports/",
+      "tables": {
+        "customers": {
+          "file": "customers.csv",
+          "description": "Customer master data",
+          "row_count": 15,
+          "columns": {
+            "customer_id": {"type": "INTEGER", "primary_key": true, "nullable": false},
+            "first_name": {"type": "VARCHAR(50)", "nullable": false},
+            "last_name": {"type": "VARCHAR(50)", "nullable": false},
+            "email": {"type": "VARCHAR(100)", "nullable": false, "unique": true},
+            "phone": {"type": "VARCHAR(20)", "nullable": true},
+            "address": {"type": "VARCHAR(200)", "nullable": true},
+            "city": {"type": "VARCHAR(50)", "nullable": true},
+            "state": {"type": "VARCHAR(2)", "nullable": true},
+            "zip_code": {"type": "VARCHAR(10)", "nullable": true},
+            "country": {"type": "VARCHAR(50)", "nullable": true},
+            "registration_date": {"type": "DATE", "nullable": false},
+            "customer_segment": {"type": "VARCHAR(20)", "nullable": true},
+            "credit_limit": {"type": "DECIMAL(10,2)", "nullable": true}
+          }
+        },
+        "products": {
+          "file": "products.csv",
+          "description": "Product catalog",
+          "row_count": 20,
+          "columns": {
+            "product_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "product_name": {"type": "VARCHAR(100)", "nullable": false},
+            "category": {"type": "VARCHAR(50)", "nullable": false},
+            "subcategory": {"type": "VARCHAR(50)", "nullable": true},
+            "brand": {"type": "VARCHAR(50)", "nullable": true},
+            "unit_price": {"type": "DECIMAL(10,2)", "nullable": false},
+            "cost_price": {"type": "DECIMAL(10,2)", "nullable": false},
+            "stock_quantity": {"type": "INTEGER", "nullable": false},
+            "reorder_level": {"type": "INTEGER", "nullable": false},
+            "supplier_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "suppliers.supplier_id"},
+            "weight_kg": {"type": "DECIMAL(8,2)", "nullable": true},
+            "dimensions": {"type": "VARCHAR(50)", "nullable": true},
+            "color": {"type": "VARCHAR(30)", "nullable": true},
+            "warranty_months": {"type": "INTEGER", "nullable": true},
+            "launch_date": {"type": "DATE", "nullable": true},
+            "discontinued": {"type": "CHAR(1)", "nullable": false}
+          }
+        },
+        "sales": {
+          "file": "sales.csv",
+          "description": "Sales transactions",
+          "row_count": 25,
+          "columns": {
+            "sale_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "customer_id": {"type": "INTEGER", "nullable": false, "foreign_key": "customers.customer_id"},
+            "product_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "products.product_id"},
+            "sale_date": {"type": "DATE", "nullable": false},
+            "quantity": {"type": "INTEGER", "nullable": false},
+            "unit_price": {"type": "DECIMAL(10,2)", "nullable": false},
+            "discount_percent": {"type": "DECIMAL(5,2)", "nullable": true},
+            "tax_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "total_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "payment_method": {"type": "VARCHAR(20)", "nullable": false},
+            "sales_rep_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "employees.employee_id"},
+            "store_id": {"type": "VARCHAR(10)", "nullable": true},
+            "order_status": {"type": "VARCHAR(20)", "nullable": false},
+            "shipping_address": {"type": "VARCHAR(200)", "nullable": true},
+            "delivery_date": {"type": "DATE", "nullable": true}
+          }
+        },
+        "inventory": {
+          "file": "inventory.csv",
+          "description": "Inventory levels by warehouse",
+          "row_count": 20,
+          "columns": {
+            "inventory_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "product_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "products.product_id"},
+            "warehouse_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "warehouses.warehouse_id"},
+            "quantity_on_hand": {"type": "INTEGER", "nullable": false},
+            "quantity_reserved": {"type": "INTEGER", "nullable": false},
+            "quantity_available": {"type": "INTEGER", "nullable": false},
+            "reorder_point": {"type": "INTEGER", "nullable": false},
+            "max_stock_level": {"type": "INTEGER", "nullable": false},
+            "last_restock_date": {"type": "DATE", "nullable": true},
+            "next_restock_date": {"type": "DATE", "nullable": true},
+            "location_bin": {"type": "VARCHAR(20)", "nullable": true},
+            "inventory_value": {"type": "DECIMAL(12,2)", "nullable": false},
+            "last_count_date": {"type": "DATE", "nullable": true}
+          }
+        },
+        "suppliers": {
+          "file": "suppliers.csv",
+          "description": "Supplier information",
+          "row_count": 10,
+          "columns": {
+            "supplier_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "supplier_name": {"type": "VARCHAR(100)", "nullable": false},
+            "contact_person": {"type": "VARCHAR(100)", "nullable": true},
+            "email": {"type": "VARCHAR(100)", "nullable": false},
+            "phone": {"type": "VARCHAR(20)", "nullable": true},
+            "address": {"type": "VARCHAR(200)", "nullable": true},
+            "city": {"type": "VARCHAR(50)", "nullable": true},
+            "state": {"type": "VARCHAR(2)", "nullable": true},
+            "zip_code": {"type": "VARCHAR(10)", "nullable": true},
+            "country": {"type": "VARCHAR(50)", "nullable": true},
+            "payment_terms": {"type": "VARCHAR(20)", "nullable": true},
+            "credit_rating": {"type": "VARCHAR(5)", "nullable": true},
+            "tax_id": {"type": "VARCHAR(20)", "nullable": true},
+            "bank_account": {"type": "VARCHAR(30)", "nullable": true},
+            "active_status": {"type": "VARCHAR(10)", "nullable": false}
+          }
+        },
+        "employees": {
+          "file": "employees.csv",
+          "description": "Employee records",
+          "row_count": 16,
+          "columns": {
+            "employee_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "first_name": {"type": "VARCHAR(50)", "nullable": false},
+            "last_name": {"type": "VARCHAR(50)", "nullable": false},
+            "email": {"type": "VARCHAR(100)", "nullable": false, "unique": true},
+            "phone": {"type": "VARCHAR(20)", "nullable": true},
+            "hire_date": {"type": "DATE", "nullable": false},
+            "job_title": {"type": "VARCHAR(50)", "nullable": false},
+            "department": {"type": "VARCHAR(50)", "nullable": false},
+            "manager_id": {"type": "VARCHAR(10)", "nullable": true, "foreign_key": "employees.employee_id"},
+            "salary": {"type": "DECIMAL(10,2)", "nullable": false},
+            "commission_pct": {"type": "DECIMAL(5,2)", "nullable": true},
+            "office_location": {"type": "VARCHAR(50)", "nullable": true},
+            "employment_status": {"type": "VARCHAR(20)", "nullable": false},
+            "performance_rating": {"type": "VARCHAR(20)", "nullable": true}
+          }
+        },
+        "warehouses": {
+          "file": "warehouses.csv",
+          "description": "Warehouse locations",
+          "row_count": 8,
+          "columns": {
+            "warehouse_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "warehouse_name": {"type": "VARCHAR(100)", "nullable": false},
+            "address": {"type": "VARCHAR(200)", "nullable": false},
+            "city": {"type": "VARCHAR(50)", "nullable": false},
+            "state": {"type": "VARCHAR(2)", "nullable": false},
+            "zip_code": {"type": "VARCHAR(10)", "nullable": false},
+            "country": {"type": "VARCHAR(50)", "nullable": false},
+            "phone": {"type": "VARCHAR(20)", "nullable": true},
+            "manager_name": {"type": "VARCHAR(100)", "nullable": true},
+            "manager_email": {"type": "VARCHAR(100)", "nullable": true},
+            "capacity_sqft": {"type": "INTEGER", "nullable": false},
+            "current_utilization_pct": {"type": "DECIMAL(5,2)", "nullable": true},
+            "operating_hours": {"type": "VARCHAR(50)", "nullable": true},
+            "warehouse_type": {"type": "VARCHAR(30)", "nullable": true},
+            "climate_controlled": {"type": "VARCHAR(10)", "nullable": true}
+          }
+        },
+        "purchase_orders": {
+          "file": "purchase_orders.csv",
+          "description": "Purchase orders to suppliers",
+          "row_count": 20,
+          "columns": {
+            "po_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "supplier_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "suppliers.supplier_id"},
+            "order_date": {"type": "DATE", "nullable": false},
+            "expected_delivery_date": {"type": "DATE", "nullable": true},
+            "actual_delivery_date": {"type": "DATE", "nullable": true},
+            "order_status": {"type": "VARCHAR(20)", "nullable": false},
+            "total_amount": {"type": "DECIMAL(12,2)", "nullable": false},
+            "payment_status": {"type": "VARCHAR(20)", "nullable": false},
+            "payment_date": {"type": "DATE", "nullable": true},
+            "created_by": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "employees.employee_id"},
+            "approved_by": {"type": "VARCHAR(10)", "nullable": true, "foreign_key": "employees.employee_id"},
+            "shipping_method": {"type": "VARCHAR(30)", "nullable": true},
+            "tracking_number": {"type": "VARCHAR(50)", "nullable": true}
+          }
+        },
+        "shipments": {
+          "file": "shipments.csv",
+          "description": "Shipment tracking information",
+          "row_count": 25,
+          "columns": {
+            "shipment_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "sale_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "sales.sale_id"},
+            "warehouse_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "warehouses.warehouse_id"},
+            "carrier": {"type": "VARCHAR(30)", "nullable": false},
+            "tracking_number": {"type": "VARCHAR(50)", "nullable": false, "unique": true},
+            "ship_date": {"type": "DATE", "nullable": false},
+            "estimated_delivery": {"type": "DATE", "nullable": true},
+            "actual_delivery": {"type": "DATE", "nullable": true},
+            "shipment_status": {"type": "VARCHAR(20)", "nullable": false},
+            "shipping_cost": {"type": "DECIMAL(8,2)", "nullable": false},
+            "weight_kg": {"type": "DECIMAL(8,2)", "nullable": true},
+            "dimensions": {"type": "VARCHAR(50)", "nullable": true},
+            "insurance_value": {"type": "DECIMAL(10,2)", "nullable": true},
+            "signature_required": {"type": "VARCHAR(5)", "nullable": true}
+          }
+        },
+        "returns": {
+          "file": "returns.csv",
+          "description": "Product returns and refunds",
+          "row_count": 10,
+          "columns": {
+            "return_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "sale_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "sales.sale_id"},
+            "customer_id": {"type": "INTEGER", "nullable": false, "foreign_key": "customers.customer_id"},
+            "product_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "products.product_id"},
+            "return_date": {"type": "DATE", "nullable": false},
+            "return_reason": {"type": "VARCHAR(100)", "nullable": false},
+            "return_quantity": {"type": "INTEGER", "nullable": false},
+            "refund_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "return_status": {"type": "VARCHAR(20)", "nullable": false},
+            "processed_by": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "employees.employee_id"},
+            "processed_date": {"type": "DATE", "nullable": true},
+            "restocking_fee": {"type": "DECIMAL(8,2)", "nullable": true},
+            "condition": {"type": "VARCHAR(20)", "nullable": true},
+            "resolution": {"type": "VARCHAR(50)", "nullable": true}
+          }
+        }
+      }
+    },
+    "sqlserver": {
+      "database_name": "sqlserver_production",
+      "database_type": "SQL Server",
+      "export_location": "database_exports/sqlserver_exports/",
+      "tables": {
+        "orders": {
+          "file": "orders.csv",
+          "description": "Customer orders",
+          "row_count": 25,
+          "columns": {
+            "order_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "customer_id": {"type": "INTEGER", "nullable": false},
+            "order_date": {"type": "DATE", "nullable": false},
+            "order_status": {"type": "VARCHAR(20)", "nullable": false},
+            "total_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "payment_method": {"type": "VARCHAR(30)", "nullable": false},
+            "billing_address": {"type": "VARCHAR(200)", "nullable": true},
+            "shipping_address": {"type": "VARCHAR(200)", "nullable": true},
+            "order_priority": {"type": "VARCHAR(10)", "nullable": true},
+            "sales_channel": {"type": "VARCHAR(20)", "nullable": true},
+            "discount_code": {"type": "VARCHAR(20)", "nullable": true},
+            "notes": {"type": "VARCHAR(500)", "nullable": true}
+          }
+        },
+        "order_items": {
+          "file": "order_items.csv",
+          "description": "Line items for each order",
+          "row_count": 46,
+          "columns": {
+            "order_item_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "order_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "orders.order_id"},
+            "product_id": {"type": "VARCHAR(10)", "nullable": false},
+            "quantity": {"type": "INTEGER", "nullable": false},
+            "unit_price": {"type": "DECIMAL(10,2)", "nullable": false},
+            "discount_amount": {"type": "DECIMAL(10,2)", "nullable": true},
+            "line_total": {"type": "DECIMAL(10,2)", "nullable": false},
+            "tax_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "item_status": {"type": "VARCHAR(20)", "nullable": false},
+            "warehouse_location": {"type": "VARCHAR(20)", "nullable": true}
+          }
+        },
+        "payments": {
+          "file": "payments.csv",
+          "description": "Payment transactions",
+          "row_count": 25,
+          "columns": {
+            "payment_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "order_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "orders.order_id"},
+            "payment_date": {"type": "DATE", "nullable": false},
+            "payment_method": {"type": "VARCHAR(30)", "nullable": false},
+            "payment_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "transaction_id": {"type": "VARCHAR(50)", "nullable": false, "unique": true},
+            "payment_status": {"type": "VARCHAR(20)", "nullable": false},
+            "card_last_four": {"type": "VARCHAR(4)", "nullable": true},
+            "card_type": {"type": "VARCHAR(20)", "nullable": true},
+            "authorization_code": {"type": "VARCHAR(20)", "nullable": true},
+            "payment_gateway": {"type": "VARCHAR(30)", "nullable": true},
+            "processing_fee": {"type": "DECIMAL(8,2)", "nullable": true}
+          }
+        },
+        "invoices": {
+          "file": "invoices.csv",
+          "description": "Customer invoices",
+          "row_count": 25,
+          "columns": {
+            "invoice_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "order_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "orders.order_id"},
+            "invoice_date": {"type": "DATE", "nullable": false},
+            "due_date": {"type": "DATE", "nullable": false},
+            "invoice_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "tax_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "total_amount": {"type": "DECIMAL(10,2)", "nullable": false},
+            "payment_status": {"type": "VARCHAR(20)", "nullable": false},
+            "payment_date": {"type": "DATE", "nullable": true},
+            "invoice_number": {"type": "VARCHAR(20)", "nullable": false, "unique": true},
+            "billing_email": {"type": "VARCHAR(100)", "nullable": true},
+            "terms": {"type": "VARCHAR(20)", "nullable": true}
+          }
+        },
+        "customer_reviews": {
+          "file": "customer_reviews.csv",
+          "description": "Product reviews from customers",
+          "row_count": 15,
+          "columns": {
+            "review_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "customer_id": {"type": "INTEGER", "nullable": false},
+            "product_id": {"type": "VARCHAR(10)", "nullable": false},
+            "order_id": {"type": "VARCHAR(10)", "nullable": false, "foreign_key": "orders.order_id"},
+            "rating": {"type": "INTEGER", "nullable": false},
+            "review_title": {"type": "VARCHAR(100)", "nullable": true},
+            "review_text": {"type": "VARCHAR(1000)", "nullable": true},
+            "review_date": {"type": "DATE", "nullable": false},
+            "verified_purchase": {"type": "VARCHAR(5)", "nullable": false},
+            "helpful_count": {"type": "INTEGER", "nullable": true},
+            "response_from_seller": {"type": "VARCHAR(500)", "nullable": true},
+            "response_date": {"type": "DATE", "nullable": true}
+          }
+        },
+        "promotions": {
+          "file": "promotions.csv",
+          "description": "Promotional campaigns and discount codes",
+          "row_count": 10,
+          "columns": {
+            "promotion_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "promotion_code": {"type": "VARCHAR(20)", "nullable": false, "unique": true},
+            "promotion_name": {"type": "VARCHAR(100)", "nullable": false},
+            "description": {"type": "VARCHAR(500)", "nullable": true},
+            "discount_type": {"type": "VARCHAR(20)", "nullable": false},
+            "discount_value": {"type": "DECIMAL(10,2)", "nullable": false},
+            "start_date": {"type": "DATE", "nullable": false},
+            "end_date": {"type": "DATE", "nullable": false},
+            "min_purchase_amount": {"type": "DECIMAL(10,2)", "nullable": true},
+            "max_discount_amount": {"type": "DECIMAL(10,2)", "nullable": true},
+            "usage_limit": {"type": "INTEGER", "nullable": true},
+            "times_used": {"type": "INTEGER", "nullable": false},
+            "active_status": {"type": "VARCHAR(10)", "nullable": false}
+          }
+        },
+        "support_tickets": {
+          "file": "support_tickets.csv",
+          "description": "Customer support tickets",
+          "row_count": 15,
+          "columns": {
+            "ticket_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "customer_id": {"type": "INTEGER", "nullable": false},
+            "order_id": {"type": "VARCHAR(10)", "nullable": true, "foreign_key": "orders.order_id"},
+            "ticket_date": {"type": "DATE", "nullable": false},
+            "ticket_status": {"type": "VARCHAR(20)", "nullable": false},
+            "priority": {"type": "VARCHAR(10)", "nullable": false},
+            "category": {"type": "VARCHAR(50)", "nullable": false},
+            "subject": {"type": "VARCHAR(200)", "nullable": false},
+            "description": {"type": "VARCHAR(1000)", "nullable": true},
+            "assigned_to": {"type": "VARCHAR(10)", "nullable": true},
+            "resolution_date": {"type": "DATE", "nullable": true},
+            "resolution_notes": {"type": "VARCHAR(1000)", "nullable": true},
+            "satisfaction_rating": {"type": "INTEGER", "nullable": true}
+          }
+        },
+        "shipping_carriers": {
+          "file": "shipping_carriers.csv",
+          "description": "Shipping carrier information",
+          "row_count": 5,
+          "columns": {
+            "carrier_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "carrier_name": {"type": "VARCHAR(50)", "nullable": false},
+            "carrier_code": {"type": "VARCHAR(10)", "nullable": false, "unique": true},
+            "contact_phone": {"type": "VARCHAR(20)", "nullable": true},
+            "contact_email": {"type": "VARCHAR(100)", "nullable": true},
+            "website": {"type": "VARCHAR(100)", "nullable": true},
+            "service_types": {"type": "VARCHAR(200)", "nullable": true},
+            "average_delivery_days": {"type": "VARCHAR(10)", "nullable": true},
+            "tracking_url_template": {"type": "VARCHAR(200)", "nullable": true},
+            "active_status": {"type": "VARCHAR(10)", "nullable": false},
+            "contract_start_date": {"type": "DATE", "nullable": true},
+            "contract_end_date": {"type": "DATE", "nullable": true},
+            "base_rate": {"type": "DECIMAL(8,2)", "nullable": true},
+            "insurance_available": {"type": "VARCHAR(5)", "nullable": true}
+          }
+        },
+        "product_categories": {
+          "file": "product_categories.csv",
+          "description": "Product category hierarchy",
+          "row_count": 15,
+          "columns": {
+            "category_id": {"type": "VARCHAR(10)", "primary_key": true, "nullable": false},
+            "category_name": {"type": "VARCHAR(100)", "nullable": false},
+            "parent_category_id": {"type": "VARCHAR(10)", "nullable": true, "foreign_key": "product_categories.category_id"},
+            "description": {"type": "VARCHAR(500)", "nullable": true},
+            "display_order": {"type": "INTEGER", "nullable": true},
+            "active_status": {"type": "VARCHAR(10)", "nullable": false},
+            "image_url": {"type": "VARCHAR(200)", "nullable": true},
+            "seo_keywords": {"type": "VARCHAR(200)", "nullable": true},
+            "created_date": {"type": "DATE", "nullable": true},
+            "updated_date": {"type": "DATE", "nullable": true}
+          }
+        }
+      }
+    }
+  },
+  "common_queries": {
+    "db2": [
+      "SELECT * FROM customers WHERE customer_segment = 'Premium'",
+      "SELECT p.product_name, SUM(s.total_amount) as revenue FROM sales s JOIN products p ON s.product_id = p.product_id GROUP BY p.product_name ORDER BY revenue DESC",
+      "SELECT * FROM inventory WHERE quantity_available < reorder_point",
+      "SELECT c.first_name, c.last_name, COUNT(s.sale_id) as order_count FROM customers c JOIN sales s ON c.customer_id = s.customer_id GROUP BY c.customer_id, c.first_name, c.last_name"
+    ],
+    "sqlserver": [
+      "SELECT * FROM orders WHERE order_status = 'Completed' AND order_date >= '2024-01-01'",
+      "SELECT o.order_id, SUM(oi.line_total) as total FROM orders o JOIN order_items oi ON o.order_id = oi.order_id GROUP BY o.order_id",
+      "SELECT product_id, AVG(rating) as avg_rating, COUNT(*) as review_count FROM customer_reviews GROUP BY product_id",
+      "SELECT promotion_code, times_used, usage_limit FROM promotions WHERE active_status = 'Active'"
+    ]
+  }
+}
