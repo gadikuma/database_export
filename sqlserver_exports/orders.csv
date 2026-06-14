@@ -1,0 +1,26 @@
+order_id,customer_id,order_date,order_status,total_amount,payment_method,billing_address,shipping_address,order_priority,sales_channel,discount_code,notes
+ORD1001,1001,2024-01-10,Completed,1599.99,Credit Card,123 Main St New York NY 10001,123 Main St New York NY 10001,High,Online,WINTER10,Rush delivery requested
+ORD1002,1002,2024-01-12,Completed,249.50,PayPal,456 Oak Ave Los Angeles CA 90001,456 Oak Ave Los Angeles CA 90001,Normal,Online,,
+ORD1003,1003,2024-01-15,Completed,3250.00,Credit Card,789 Pine Rd Chicago IL 60601,789 Pine Rd Chicago IL 60601,High,Enterprise,CORP15,Bulk order
+ORD1004,1004,2024-01-18,Completed,875.99,Debit Card,321 Elm St Houston TX 77001,321 Elm St Houston TX 77001,Normal,Retail,,
+ORD1005,1005,2024-01-20,Completed,4500.00,Wire Transfer,654 Maple Dr Phoenix AZ 85001,654 Maple Dr Phoenix AZ 85001,High,Enterprise,CORP15,Annual contract
+ORD1006,1006,2024-01-22,Completed,450.00,Credit Card,987 Cedar Ln Philadelphia PA 19101,987 Cedar Ln Philadelphia PA 19101,Normal,Online,,
+ORD1007,1007,2024-01-25,Completed,1250.75,Credit Card,147 Birch Ct San Antonio TX 78201,147 Birch Ct San Antonio TX 78201,Normal,Online,SAVE5,
+ORD1008,1008,2024-01-28,Completed,2100.00,PayPal,258 Spruce Way San Diego CA 92101,258 Spruce Way San Diego CA 92101,High,Online,,
+ORD1009,1009,2024-02-01,Completed,680.50,Debit Card,369 Ash Blvd Dallas TX 75201,369 Ash Blvd Dallas TX 75201,Normal,Retail,,
+ORD1010,1010,2024-02-03,Completed,1850.00,Credit Card,741 Willow Pl San Jose CA 95101,741 Willow Pl San Jose CA 95101,High,Online,WINTER10,
+ORD1011,1011,2024-02-05,Completed,3200.00,Wire Transfer,852 Poplar St Austin TX 78701,852 Poplar St Austin TX 78701,High,Enterprise,CORP15,Quarterly order
+ORD1012,1012,2024-02-08,Completed,525.99,PayPal,963 Hickory Ave Jacksonville FL 32099,963 Hickory Ave Jacksonville FL 32099,Normal,Online,,
+ORD1013,1013,2024-02-10,Completed,2750.00,Credit Card,159 Walnut Dr Fort Worth TX 76101,159 Walnut Dr Fort Worth TX 76101,High,Online,SAVE5,
+ORD1014,1014,2024-02-12,Completed,395.00,Debit Card,357 Chestnut Rd Columbus OH 43085,357 Chestnut Rd Columbus OH 43085,Normal,Retail,,
+ORD1015,1015,2024-02-15,Completed,5200.00,Wire Transfer,486 Sycamore Ln Charlotte NC 28201,486 Sycamore Ln Charlotte NC 28201,High,Enterprise,CORP15,Major account
+ORD1016,1001,2024-02-18,Completed,890.00,Credit Card,123 Main St New York NY 10001,123 Main St New York NY 10001,Normal,Online,,
+ORD1017,1003,2024-02-20,Completed,1450.00,PayPal,789 Pine Rd Chicago IL 60601,789 Pine Rd Chicago IL 60601,Normal,Online,WINTER10,
+ORD1018,1005,2024-02-22,Completed,3800.00,Credit Card,654 Maple Dr Phoenix AZ 85001,654 Maple Dr Phoenix AZ 85001,High,Enterprise,CORP15,
+ORD1019,1007,2024-02-25,Completed,725.50,Debit Card,147 Birch Ct San Antonio TX 78201,147 Birch Ct San Antonio TX 78201,Normal,Retail,,
+ORD1020,1008,2024-02-28,Completed,2250.00,Credit Card,258 Spruce Way San Diego CA 92101,258 Spruce Way San Diego CA 92101,High,Online,,
+ORD1021,1010,2024-03-02,Completed,1680.00,PayPal,741 Willow Pl San Jose CA 95101,741 Willow Pl San Jose CA 95101,Normal,Online,SAVE5,
+ORD1022,1012,2024-03-05,Completed,950.00,Credit Card,963 Hickory Ave Jacksonville FL 32099,963 Hickory Ave Jacksonville FL 32099,Normal,Online,,
+ORD1023,1013,2024-03-08,Completed,4100.00,Wire Transfer,159 Walnut Dr Fort Worth TX 76101,159 Walnut Dr Fort Worth TX 76101,High,Enterprise,CORP15,
+ORD1024,1015,2024-03-10,Completed,1575.00,Credit Card,486 Sycamore Ln Charlotte NC 28201,486 Sycamore Ln Charlotte NC 28201,Normal,Online,,
+ORD1025,1002,2024-03-12,Processing,825.00,PayPal,456 Oak Ave Los Angeles CA 90001,456 Oak Ave Los Angeles CA 90001,Normal,Online,,In progress

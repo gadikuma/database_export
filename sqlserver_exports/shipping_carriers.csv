@@ -1,0 +1,6 @@
+carrier_id,carrier_name,carrier_code,contact_phone,contact_email,website,service_types,average_delivery_days,tracking_url_template,active_status,contract_start_date,contract_end_date,base_rate,insurance_available
+CAR001,FedEx,FEDEX,1-800-463-3339,support@fedex.com,www.fedex.com,Ground|Express|Overnight,2-5,https://www.fedex.com/track?tracknumber={tracking},Active,2023-01-01,2025-12-31,15.00,Yes
+CAR002,UPS,UPS,1-800-742-5877,support@ups.com,www.ups.com,Ground|2-Day|Next Day,2-5,https://www.ups.com/track?tracknum={tracking},Active,2023-01-01,2025-12-31,14.50,Yes
+CAR003,USPS,USPS,1-800-275-8777,support@usps.com,www.usps.com,First Class|Priority|Express,3-7,https://tools.usps.com/go/TrackConfirmAction?tLabels={tracking},Active,2023-01-01,2025-12-31,8.00,Yes
+CAR004,DHL,DHL,1-800-225-5345,support@dhl.com,www.dhl.com,Express|International,1-3,https://www.dhl.com/track?trackingNumber={tracking},Active,2023-06-01,2025-12-31,20.00,Yes
+CAR005,Amazon Logistics,AMZL,1-888-280-4331,support@amazon.com,logistics.amazon.com,Standard|Prime,1-2,https://track.amazon.com/{tracking},Active,2024-01-01,2026-12-31,12.00,No

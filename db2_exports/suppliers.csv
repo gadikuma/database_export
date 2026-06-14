@@ -1,0 +1,11 @@
+supplier_id,supplier_name,contact_person,email,phone,address,city,state,zip_code,country,payment_terms,credit_rating,tax_id,bank_account,active_status
+S001,TechBrand Solutions Inc,Robert Chen,robert.chen@techbrand.com,555-1001,1500 Tech Park Dr,San Francisco,CA,94102,USA,Net 30,AAA,12-3456789,ACC-TB-001,Active
+S002,ComfortCo Furniture Ltd,Maria Santos,m.santos@comfortco.com,555-1002,2800 Industrial Blvd,Grand Rapids,MI,49501,USA,Net 45,AA,23-4567890,ACC-CC-002,Active
+S003,MobileTech Innovations,David Kim,david.k@mobiletech.com,555-1003,3200 Innovation Way,Austin,TX,78701,USA,Net 30,AAA,34-5678901,ACC-MT-003,Active
+S004,SoundWave Audio Corp,Jennifer Lee,j.lee@soundwave.com,555-1004,4100 Audio Ave,Nashville,TN,37201,USA,Net 60,AA,45-6789012,ACC-SW-004,Active
+S005,HomePlus Appliances,Michael Brown,m.brown@homeplus.com,555-1005,5500 Home Center Rd,Cleveland,OH,44101,USA,Net 45,A,56-7890123,ACC-HP-005,Active
+S006,BrightLight Solutions,Sarah Johnson,sarah.j@brightlight.com,555-1006,6200 Lighting Ln,Portland,OR,97201,USA,Net 30,AA,67-8901234,ACC-BL-006,Active
+S007,OfficePro Supplies,James Wilson,j.wilson@officepro.com,555-1007,7800 Office Park,Atlanta,GA,30301,USA,Net 60,AAA,78-9012345,ACC-OP-007,Active
+S008,SmartHome Technologies,Lisa Anderson,l.anderson@smarthome.com,555-1008,8900 Smart Blvd,Seattle,WA,98101,USA,Net 30,AA,89-0123456,ACC-SH-008,Active
+S009,GlobalTech Distributors,Robert Taylor,r.taylor@globaltech.com,555-1009,9100 Distribution Dr,Dallas,TX,75201,USA,Net 45,AAA,90-1234567,ACC-GT-009,Active
+S010,EcoFriendly Products Co,Emily White,e.white@ecofriendly.com,555-1010,1200 Green Way,Boulder,CO,80301,USA,Net 30,A,01-2345678,ACC-EF-010,Active

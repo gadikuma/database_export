@@ -1,0 +1,16 @@
+ticket_id,customer_id,order_id,ticket_date,ticket_status,priority,category,subject,description,assigned_to,resolution_date,resolution_notes,satisfaction_rating
+TKT1001,1001,ORD1001,2024-01-20,Closed,Medium,Delivery,Late delivery,Package arrived 2 days late,R004,2024-01-22,Apologized and offered discount on next order,4
+TKT1002,1002,ORD1002,2024-01-30,Closed,High,Product Issue,Defective mouse,Mouse stopped working after 2 weeks,R004,2024-02-01,Replacement sent,5
+TKT1003,1003,ORD1003,2024-02-08,Closed,Low,General Inquiry,Bulk order discount,Asking about volume discounts,R002,2024-02-09,Provided corporate discount code,5
+TKT1004,1004,ORD1004,2024-02-15,Closed,Medium,Billing,Incorrect charge,Charged twice for same order,R007,2024-02-16,Refund processed,4
+TKT1005,1005,ORD1005,2024-02-20,Closed,Low,Product Question,Setup assistance,Need help setting up standing desk,R004,2024-02-21,Provided setup video link,5
+TKT1006,1006,ORD1006,2024-02-25,Closed,High,Product Issue,Wrong color received,Ordered black but received white,R004,2024-02-26,Exchange processed,5
+TKT1007,1007,ORD1007,2024-03-01,Closed,Medium,Delivery,Missing item,One item missing from order,R004,2024-03-03,Item shipped separately,4
+TKT1008,1008,ORD1008,2024-03-05,Closed,Low,General Inquiry,Warranty information,Questions about product warranty,R004,2024-03-05,Warranty details provided,5
+TKT1009,1009,ORD1009,2024-03-10,Closed,Medium,Return Request,Return coffee maker,Product not meeting expectations,R004,2024-03-12,Return approved with restocking fee,3
+TKT1010,1010,ORD1010,2024-03-15,Open,High,Technical Support,Printer not connecting,Cannot connect printer to WiFi,R004,,Troubleshooting in progress,
+TKT1011,1011,ORD1011,2024-03-18,Closed,Low,Product Question,Compatibility check,Checking if accessories are compatible,R004,2024-03-18,Confirmed compatibility,5
+TKT1012,1012,ORD1012,2024-03-20,Closed,Medium,Billing,Invoice correction,Need corrected invoice for accounting,R007,2024-03-21,Corrected invoice sent,5
+TKT1013,1013,ORD1013,2024-03-22,Open,Medium,Delivery,Tracking not updating,Tracking number not showing updates,R004,,Investigating with carrier,
+TKT1014,1014,ORD1014,2024-03-25,Closed,Low,General Inquiry,Product recommendation,Looking for product suggestions,R002,2024-03-25,Recommendations provided,4
+TKT1015,1015,ORD1015,2024-03-28,Open,High,Product Issue,Damaged in transit,Item arrived damaged,R004,,Replacement being processed,

@@ -1,0 +1,16 @@
+review_id,customer_id,product_id,order_id,rating,review_title,review_text,review_date,verified_purchase,helpful_count,response_from_seller,response_date
+REV1001,1001,P1001,ORD1001,5,Excellent laptop!,This laptop exceeded my expectations. Fast performance and great build quality.,2024-01-25,Yes,12,Thank you for your feedback!,2024-01-26
+REV1002,1002,P1002,ORD1002,4,Good mouse,Works well but could be more ergonomic.,2024-01-28,Yes,5,,
+REV1003,1003,P1005,ORD1003,5,Best smartphone,Amazing camera quality and battery life.,2024-02-05,Yes,18,We appreciate your review!,2024-02-06
+REV1004,1004,P1003,ORD1004,5,Very comfortable chair,Perfect for long work hours. Highly recommend.,2024-02-10,Yes,8,,
+REV1005,1005,P1004,ORD1005,4,Good desk,Sturdy and spacious but assembly was challenging.,2024-02-15,Yes,6,We're glad you like it!,2024-02-16
+REV1006,1006,P1006,ORD1006,5,Great sound quality,Best headphones I've owned. Noise cancellation is superb.,2024-02-18,Yes,15,,
+REV1007,1007,P1008,ORD1007,4,Nice monitor,Good display quality but stand could be better.,2024-02-22,Yes,4,,
+REV1008,1008,P1011,ORD1008,5,Love this tablet,Perfect size and performance. Great for work and entertainment.,2024-03-05,Yes,10,Thank you for choosing us!,2024-03-06
+REV1009,1009,P1007,ORD1009,3,Average coffee maker,Works fine but nothing special.,2024-02-28,Yes,2,,
+REV1010,1010,P1013,ORD1010,4,Good printer,Prints well and easy to set up.,2024-03-08,Yes,7,,
+REV1011,1011,P1017,ORD1011,5,Excellent smartwatch,Tracks everything perfectly. Battery lasts 2 days.,2024-03-12,Yes,14,We're thrilled you love it!,2024-03-13
+REV1012,1012,P1009,ORD1012,4,Comfortable keyboard,Good typing experience but a bit pricey.,2024-03-15,Yes,5,,
+REV1013,1013,P1001,ORD1013,5,Outstanding laptop,Fast processor and beautiful display.,2024-03-18,Yes,9,,
+REV1014,1014,P1012,ORD1014,5,Perfect desk lamp,Adjustable and bright. Love the design.,2024-03-20,Yes,6,Thank you!,2024-03-21
+REV1015,1015,P1018,ORD1015,5,Fast SSD,Transfer speeds are incredible.,2024-03-25,Yes,11,,

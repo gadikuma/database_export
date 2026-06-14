@@ -1,0 +1,17 @@
+employee_id,first_name,last_name,email,phone,hire_date,job_title,department,manager_id,salary,commission_pct,office_location,employment_status,performance_rating
+R001,Thomas,Anderson,t.anderson@company.com,555-2001,2020-03-15,Sales Manager,Sales,,85000.00,5.0,New York,Active,Excellent
+R002,Rachel,Green,r.green@company.com,555-2002,2021-06-20,Sales Representative,Sales,R001,55000.00,3.0,Los Angeles,Active,Good
+R003,Michael,Scott,m.scott@company.com,555-2003,2019-01-10,Sales Representative,Sales,R001,58000.00,3.5,Chicago,Active,Excellent
+R004,Pam,Beesly,p.beesly@company.com,555-2004,2021-09-05,Customer Service Rep,Customer Service,R010,42000.00,0.0,Houston,Active,Good
+R005,Jim,Halpert,j.halpert@company.com,555-2005,2020-11-12,Sales Representative,Sales,R001,56000.00,3.0,Phoenix,Active,Excellent
+R006,Dwight,Schrute,d.schrute@company.com,555-2006,2018-05-22,Senior Sales Rep,Sales,R001,68000.00,4.0,Philadelphia,Active,Excellent
+R007,Angela,Martin,a.martin@company.com,555-2007,2019-08-30,Accountant,Finance,R011,62000.00,0.0,San Antonio,Active,Good
+R008,Kevin,Malone,k.malone@company.com,555-2008,2020-02-14,Accountant,Finance,R011,58000.00,0.0,San Diego,Active,Satisfactory
+R009,Oscar,Martinez,o.martinez@company.com,555-2009,2019-12-01,Senior Accountant,Finance,R011,72000.00,0.0,Dallas,Active,Excellent
+R010,Kelly,Kapoor,k.kapoor@company.com,555-2010,2021-04-18,Customer Service Manager,Customer Service,,75000.00,0.0,San Jose,Active,Good
+R011,Stanley,Hudson,s.hudson@company.com,555-2011,2017-07-25,Finance Manager,Finance,,88000.00,0.0,Austin,Active,Good
+R012,Phyllis,Vance,p.vance@company.com,555-2012,2020-10-08,Sales Representative,Sales,R001,54000.00,3.0,Jacksonville,Active,Good
+R013,Ryan,Howard,r.howard@company.com,555-2013,2022-01-20,Marketing Specialist,Marketing,R014,52000.00,0.0,Fort Worth,Active,Good
+R014,Toby,Flenderson,t.flenderson@company.com,555-2014,2018-03-12,Marketing Manager,Marketing,,82000.00,0.0,Columbus,Active,Excellent
+R015,Creed,Bratton,c.bratton@company.com,555-2015,2019-06-15,Quality Assurance,Operations,R016,48000.00,0.0,Charlotte,Active,Satisfactory
+R016,Meredith,Palmer,m.palmer@company.com,555-2016,2018-09-28,Operations Manager,Operations,,86000.00,0.0,Indianapolis,Active,Good

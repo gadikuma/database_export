@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,address,city,state,zip_code,country,phone,manager_name,manager_email,capacity_sqft,current_utilization_pct,operating_hours,warehouse_type,climate_controlled
+WH01,Central Distribution Center,1000 Warehouse Blvd,Memphis,TN,38101,USA,555-3001,John Davis,j.davis@company.com,150000,78.5,24/7,Distribution,Yes
+WH02,West Coast Fulfillment,2500 Pacific Ave,Los Angeles,CA,90001,USA,555-3002,Sarah Miller,s.miller@company.com,120000,82.3,Mon-Sat 6AM-10PM,Fulfillment,Yes
+WH03,East Coast Storage,3200 Atlantic Dr,Newark,NJ,07101,USA,555-3003,Michael Chen,m.chen@company.com,95000,65.8,24/7,Storage,Partial
+WH04,Midwest Hub,4100 Central Pkwy,Chicago,IL,60601,USA,555-3004,Jennifer Lopez,j.lopez@company.com,180000,71.2,24/7,Distribution,Yes
+WH05,Southern Regional,5500 Commerce St,Atlanta,GA,30301,USA,555-3005,Robert Taylor,r.taylor@company.com,110000,68.9,Mon-Fri 7AM-9PM,Regional,Yes
+WH06,Texas Distribution,6200 Industrial Way,Dallas,TX,75201,USA,555-3006,Lisa Anderson,l.anderson@company.com,135000,75.4,24/7,Distribution,Partial
+WH07,Pacific Northwest,7800 Logistics Ln,Seattle,WA,98101,USA,555-3007,David Wilson,d.wilson@company.com,100000,70.1,Mon-Sat 6AM-10PM,Regional,Yes
+WH08,Mountain States,8900 Distribution Dr,Denver,CO,80201,USA,555-3008,Emily White,e.white@company.com,85000,62.5,Mon-Fri 7AM-9PM,Regional,Partial

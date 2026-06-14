@@ -1,0 +1,11 @@
+promotion_id,promotion_code,promotion_name,description,discount_type,discount_value,start_date,end_date,min_purchase_amount,max_discount_amount,usage_limit,times_used,active_status
+PROMO001,WINTER10,Winter Sale 10%,10% off on all orders,Percentage,10.00,2024-01-01,2024-01-31,100.00,200.00,1000,156,Expired
+PROMO002,SAVE5,Save 5% Today,5% discount on orders,Percentage,5.00,2024-01-15,2024-03-31,50.00,100.00,500,89,Active
+PROMO003,CORP15,Corporate Discount,15% off for enterprise customers,Percentage,15.00,2024-01-01,2024-12-31,1000.00,1000.00,100,42,Active
+PROMO004,SPRING20,Spring Special,20% off selected items,Percentage,20.00,2024-03-01,2024-03-31,200.00,300.00,500,0,Active
+PROMO005,FREESHIP,Free Shipping,Free shipping on orders over $100,Fixed,0.00,2024-01-01,2024-12-31,100.00,50.00,10000,2458,Active
+PROMO006,NEWCUST25,New Customer 25,25% off first order,Percentage,25.00,2024-01-01,2024-12-31,0.00,150.00,1000,234,Active
+PROMO007,BULK10,Bulk Order Discount,10% off orders over $500,Percentage,10.00,2024-01-01,2024-12-31,500.00,500.00,200,67,Active
+PROMO008,FLASH50,Flash Sale,50% off clearance items,Percentage,50.00,2024-02-14,2024-02-14,0.00,200.00,100,98,Expired
+PROMO009,LOYAL15,Loyalty Reward,15% for returning customers,Percentage,15.00,2024-01-01,2024-12-31,0.00,250.00,5000,1245,Active
+PROMO010,TECH20,Tech Tuesday,20% off electronics,Percentage,20.00,2024-01-01,2024-12-31,100.00,400.00,300,78,Active

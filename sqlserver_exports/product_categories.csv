@@ -1,0 +1,16 @@
+category_id,category_name,parent_category_id,description,display_order,active_status,image_url,seo_keywords,created_date,updated_date
+CAT001,Electronics,,Electronic devices and accessories,1,Active,/images/categories/electronics.jpg,electronics gadgets technology devices,2023-01-01,2024-01-15
+CAT002,Computers,CAT001,Desktop and laptop computers,1,Active,/images/categories/computers.jpg,computers laptops desktops PC,2023-01-01,2024-01-15
+CAT003,Mobile Devices,CAT001,Smartphones and tablets,2,Active,/images/categories/mobile.jpg,smartphones tablets mobile phones,2023-01-01,2024-01-15
+CAT004,Accessories,CAT001,Electronic accessories,3,Active,/images/categories/accessories.jpg,accessories peripherals gadgets,2023-01-01,2024-01-15
+CAT005,Audio,CAT001,Headphones and speakers,4,Active,/images/categories/audio.jpg,headphones speakers audio sound,2023-01-01,2024-01-15
+CAT006,Furniture,,Office and home furniture,2,Active,/images/categories/furniture.jpg,furniture office home desk chair,2023-01-01,2024-01-15
+CAT007,Seating,CAT006,Chairs and seating solutions,1,Active,/images/categories/seating.jpg,chairs seating office ergonomic,2023-01-01,2024-01-15
+CAT008,Desks,CAT006,Office desks and workstations,2,Active,/images/categories/desks.jpg,desks workstations office standing,2023-01-01,2024-01-15
+CAT009,Storage,CAT006,Storage solutions and cabinets,3,Active,/images/categories/storage.jpg,storage cabinets shelves organization,2023-01-01,2024-01-15
+CAT010,Appliances,,Home and kitchen appliances,3,Active,/images/categories/appliances.jpg,appliances kitchen home electronics,2023-01-01,2024-01-15
+CAT011,Kitchen,CAT010,Kitchen appliances,1,Active,/images/categories/kitchen.jpg,kitchen appliances cooking coffee,2023-01-01,2024-01-15
+CAT012,Office Supplies,,Office supplies and equipment,4,Active,/images/categories/office.jpg,office supplies stationery equipment,2023-01-01,2024-01-15
+CAT013,Presentation,CAT012,Presentation equipment,1,Active,/images/categories/presentation.jpg,presentation whiteboard projector,2023-01-01,2024-01-15
+CAT014,Lighting,,Lighting solutions,5,Active,/images/categories/lighting.jpg,lighting lamps LED desk,2023-01-01,2024-01-15
+CAT015,Desk Lighting,CAT014,Desk and task lighting,1,Active,/images/categories/desk-lighting.jpg,desk lamp LED task lighting,2023-01-01,2024-01-15
